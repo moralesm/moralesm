@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Mario!
+
+I'm an MIT Math/CS grad, full-stack engineer and former Head of Engineering focused on building high-throughput Python backends and AI infrastructure.
+
+### A Note on my GitHub Activity
+I value my online data privacy very highly and do not maintain a social media presence or public repositories for my personal work. The vast majority of my engineering footprint exists within private enterprise codebases at **Snap, Inc.**, **Surveill AI**, and others.
+
 
 <!--
 **moralesm/moralesm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
